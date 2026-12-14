@@ -1,6 +1,8 @@
 {
   "short_name": "LVH Bees",
   "name": "LVH Bees Imker App",
+  "description": "Kasten, controles, varroa, bloeiboog en verslagen voor mijn bijenvolken",
+  "lang": "nl",
   "icons": [
     {
       "src": "bij.png",
@@ -29,8 +31,9 @@
   ],
   "start_url": "/LVH_BEES/index.html",
   "id": "/LVH_BEES/",
+  "scope": "/LVH_BEES/",
   "background_color": "#0E0A02",
   "theme_color": "#0E0A02",
   "display": "standalone",
-  "orientation": "portrait"
+  "orientation": "any"
 }
